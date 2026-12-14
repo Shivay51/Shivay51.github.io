@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-13T20:56:36Z",
+  "generatedAt": "2026-12-14T09:21:45Z",
   "nifty": {
-    "price": 25921.8,
-    "dayHigh": 25953.9,
-    "dayLow": 25549.9,
-    "prevClose": 25963.3,
-    "asOf": "2026-12-11T10:11:01Z",
+    "price": 25855.95,
+    "dayHigh": 26046.4,
+    "dayLow": 25798.1,
+    "prevClose": 25921.8,
+    "asOf": "2026-12-14T09:21:44Z",
     "source": "yahoo-delayed"
   },
   "mcx_gold": null
