@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T02:40:41Z",
+  "generatedAt": "2026-12-19T08:36:26Z",
   "nifty": {
     "price": 25728.55,
     "dayHigh": 25819.6,
     "dayLow": 25543.3,
-    "prevClose": 25666.7,
+    "prevClose": 25660.2,
     "asOf": "2026-12-18T10:11:20Z",
     "source": "yahoo-delayed"
   },
